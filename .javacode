@@ -1,0 +1,20 @@
+public class VacationCostCalculator {
+
+    // Method to calculate total cost
+    public static double calculateTotalCost(double accommodationCost, double mealCost, double activityCost) {
+        return accommodationCost + mealCost + activityCost;
+    }
+
+    public static void main(String[] args) {
+        // Sample data
+        double accommodation = 900.50;
+        double meals = 350.25;
+        double activities = 200.00;
+
+        // Call the method
+        double totalCost = calculateTotalCost(accommodation, meals, activities);
+
+        // Display the result
+        System.out.printf("Total Vacation Cost: $%.2f%n", totalCost);
+    }
+}
